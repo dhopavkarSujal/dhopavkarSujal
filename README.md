@@ -43,10 +43,11 @@
 
 I'm a **MERN Stack Developer** focused on building end-to-end web applications with **MongoDB**, **Express.js**, **React.js**, and **Node.js**—from responsive user interfaces to clean REST APIs and scalable databases.
 
-- **Currently building:** [Your main project name] — [1-line description]
-- **Currently learning:** [e.g., TypeScript, Docker, or System Design]
+- **Currently building:** MindCare, ServeShare & PlanSmart
+- **Currently learning:** System Design, Docker & Cloud Deployment
 - **Open to:** Collaborations, freelance projects, and full-stack roles
 - **Ask me about:** MongoDB, Express.js, React.js, Node.js, REST APIs
+
 ---
 
 ## 🛠️ Tech Stack & Skills
@@ -97,11 +98,11 @@ I'm a **MERN Stack Developer** focused on building end-to-end web applications w
 
 ## 🚀 Featured Projects
 
-| Project | Description | Tech Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **Project One** | Short 1-line description of what it solves | Next.js, Prisma, Supabase | [Repo](https://github.com/dhopavkarSujal) • [Live](https://vercel.com) |
-| **Project Two** | Short 1-line description of what it solves | FastAPI, React, MySQL | [Repo](https://github.com/dhopavkarSujal) |
-| **Project Three** | Short 1-line description of what it solves | Node.js, Express, Firebase | [Repo](https://github.com/dhopavkarSujal) |
+| Project | Description | Links |
+| :--- | :--- | :--- |
+| **MindCare** | Student-focused mental wellness platform with AI support, mood tracking, journaling, resources, and counselling appointments. | [Repositories](https://github.com/dhopavkarSujal?tab=repositories) |
+| **ServeShare** | Donation coordination platform connecting donors and NGOs through donation management, pickups, and administrative tools. | [Repositories](https://github.com/dhopavkarSujal?tab=repositories) |
+| **PlanSmart** | Productivity companion for organizing goals, tasks, reminders, notes, and schedules with an integrated calendar. | [Repositories](https://github.com/dhopavkarSujal?tab=repositories) |
 
 ---
 
@@ -118,6 +119,18 @@ I'm a **MERN Stack Developer** focused on building end-to-end web applications w
 
 <br />
 
-<img src="https://github-profile-trophy.vercel.app/?username=dhopavkarSujal&theme=gitdimmed&no-frame=true&no-bg=true&margin-w=6&row=1" alt="GitHub Trophies" />
+<img src="https://github-profile-trophy.vercel.app/?username=dhopavkarSujal&theme=onedark&no-frame=true&no-bg=true&margin-w=6&row=1" alt="GitHub Trophies" />
+
+</div>
+
+<div align="center">
+
+<br />
+
+<!-- Profile Views -->
+<img src="https://komarev.com/ghpvc/?username=dhopavkarSujal&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="Profile Views" />
+
+<!-- Matching Footer Wave -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=120&section=footer" alt="Footer Wave" />
 
 </div>
