@@ -1,44 +1,50 @@
 <div align="center">
 
-<!-- Header -->
-<h1>Hi there, I'm Sujal Dhopavkar 👋</h1>
-<p><strong>Full-Stack Developer</strong> • Building scalable web apps & clean APIs</p>
+<!-- Animated Wave Header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=180&section=header&text=Hi%2C%20I'm%20Sujal%20Dhopavkar&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=MERN%20Stack%20Developer&descSize=22&descAlignY=60&animation=fadeIn" alt="Header Banner" />
 
-<!-- Profile Views -->
-<img src="https://komarev.com/ghpvc/?username=dhopavkarSujal&style=for-the-badge&color=2f81f7&label=PROFILE+VIEWS" alt="Profile Views" />
+<!-- Animated Typing Tagline -->
+<a href="https://github.com/dhopavkarSujal">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=MERN+Stack+Developer;MongoDB+%E2%80%A2+Express.js+%E2%80%A2+React.js+%E2%80%A2+Node.js;Building+fast%2C+scalable+full-stack+web+apps" alt="Typing SVG" />
+</a>
 
-<!-- Social Links (Update LinkedIn, Instagram & Mastodon handles below) -->
+<br />
+
+<!-- Clickable Social & Contact Links -->
 <p>
-  <a href="https://bsky.app/profile/dhopavkarSujal">
-    <img src="https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky" />
-  </a>
   <a href="https://linkedin.com/in/YOUR-LINKEDIN-HANDLE">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://instagram.com/YOUR-INSTAGRAM-HANDLE">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  <a href="https://YOUR-PORTFOLIO-URL.com">
+    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://mastodon.social/@YOUR-MASTODON-HANDLE">
-    <img src="https://img.shields.io/badge/Mastodon-6364FF?style=for-the-badge&logo=mastodon&logoColor=white" alt="Mastodon" />
+  <a href="https://bsky.app/profile/dhopavkarSujal">
+    <img src="https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky" />
   </a>
   <a href="mailto:sujaldhopavkar123@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
+<!-- Core MERN Stack Pills -->
+<p>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React.js" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
+</p>
+
 </div>
 
----
+## About Me
 
-## 💫 About Me
+I'm a **MERN Stack Developer** focused on building end-to-end web applications with **MongoDB**, **Express.js**, **React.js**, and **Node.js**—from responsive user interfaces to clean REST APIs and scalable databases.
 
-I'm a full-stack developer who enjoys turning ideas into fast, maintainable web applications—from responsive React/Next.js interfaces to backend APIs powered by Node.js, FastAPI, and relational databases.
+- **Currently building:** [Your main project name] — [1-line description]
+- **Currently learning:** [e.g., TypeScript, Docker, or System Design]
+- **Open to:** Collaborations, freelance projects, and full-stack roles
+- **Ask me about:** MongoDB, Express.js, React.js, Node.js, REST APIs
 
-- 🔭 **Currently working on:** `[Your main project or app name]`
-- 🌱 **Currently learning:** `[e.g., System Design, Docker, or Cloud Deployment]`
-- 👯 **Looking to collaborate on:** Open-source web apps & full-stack projects
-- 💬 **Ask me about:** React, Next.js, TypeScript, Node.js, FastAPI, or SQL
-- ⚡ **Fun fact:** `[Add a short fun fact about you]`
 
 ---
 
