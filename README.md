@@ -10,16 +10,19 @@
 
 <br />
 
-<!-- Clickable Social & Contact Links -->
+<!-- Social & Contact Links -->
 <p>
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+  <a href="https://www.linkedin.com/in/dhopavkarsujal">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/dhopavkarSujal">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://instagram.com/YOUR-INSTAGRAM-HANDLE">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   <a href="https://YOUR-PORTFOLIO-URL.com">
     <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://bsky.app/profile/dhopavkarSujal">
-    <img src="https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky" />
   </a>
   <a href="mailto:sujaldhopavkar123@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -44,8 +47,6 @@ I'm a **MERN Stack Developer** focused on building end-to-end web applications w
 - **Currently learning:** [e.g., TypeScript, Docker, or System Design]
 - **Open to:** Collaborations, freelance projects, and full-stack roles
 - **Ask me about:** MongoDB, Express.js, React.js, Node.js, REST APIs
-
-
 ---
 
 ## 🛠️ Tech Stack & Skills
