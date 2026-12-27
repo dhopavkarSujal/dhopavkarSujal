@@ -43,10 +43,12 @@
 
 I'm a **MERN Stack Developer** focused on building end-to-end web applications with **MongoDB**, **Express.js**, **React.js**, and **Node.js**—from responsive user interfaces to clean REST APIs and scalable databases.
 
-- **Currently building:** MindCare, ServeShare & PlanSmart
-- **Currently learning:** System Design, Docker & Cloud Deployment
-- **Open to:** Collaborations, freelance projects, and full-stack roles
-- **Ask me about:** MongoDB, Express.js, React.js, Node.js, REST APIs
+| | |
+| :--- | :--- |
+| 🚀 **Currently Building** | **MindCare**, **ServeShare** & **PlanSmart** |
+| 🌱 **Currently Learning** | **Java Fullstack Development** |
+| 🤝 **Open To** | Collaborations, freelance projects, and full-stack roles |
+| 💬 **Ask Me About** | `MongoDB` · `Express.js` · `React.js` · `Node.js` · `REST APIs` |
 
 ---
 
@@ -98,11 +100,11 @@ I'm a **MERN Stack Developer** focused on building end-to-end web applications w
 
 ## 🚀 Featured Projects
 
-| Project | Description | Links |
-| :--- | :--- | :--- |
-| **MindCare** | Student-focused mental wellness platform with AI support, mood tracking, journaling, resources, and counselling appointments. | [Repositories](https://github.com/dhopavkarSujal?tab=repositories) |
-| **ServeShare** | Donation coordination platform connecting donors and NGOs through donation management, pickups, and administrative tools. | [Repositories](https://github.com/dhopavkarSujal?tab=repositories) |
-| **PlanSmart** | Productivity companion for organizing goals, tasks, reminders, notes, and schedules with an integrated calendar. | [Repositories](https://github.com/dhopavkarSujal?tab=repositories) |
+| Project Name | Description | Repo Link | Live Demo |
+| :--- | :--- | :---: | :---: |
+| **MindCare** | Student-focused mental wellness platform with AI support, mood tracking, journaling, resources, and counselling appointments. | <a href="https://github.com/dhopavkarSujal?tab=repositories"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="MindCare Repo" /></a> | <a href="https://YOUR-MINDCARE-DEMO-URL"><img src="https://img.shields.io/badge/Live-1f6feb?style=flat-square&logo=vercel&logoColor=white" alt="MindCare Live" /></a> |
+| **ServeShare** | Donation coordination platform connecting donors and NGOs through donation management, pickups, and administrative tools. | <a href="https://github.com/dhopavkarSujal?tab=repositories"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="ServeShare Repo" /></a> | <a href="https://YOUR-SERVESHARE-DEMO-URL"><img src="https://img.shields.io/badge/Live-1f6feb?style=flat-square&logo=vercel&logoColor=white" alt="ServeShare Live" /></a> |
+| **PlanSmart** | Productivity companion for organizing goals, tasks, reminders, notes, and schedules with an integrated calendar. | <a href="https://github.com/dhopavkarSujal?tab=repositories"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="PlanSmart Repo" /></a> | <a href="https://YOUR-PLANSMART-DEMO-URL"><img src="https://img.shields.io/badge/Live-1f6feb?style=flat-square&logo=vercel&logoColor=white" alt="PlanSmart Live" /></a> |
 
 ---
 
@@ -110,20 +112,20 @@ I'm a **MERN Stack Developer** focused on building end-to-end web applications w
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.shion.dev/api?username=dhopavkarSujal&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=dhopavkarSujal&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dhopavkarSujal&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&include_all_commits=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhopavkarSujal&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" />
+</p>
 
-<br />
+<p>
+  <img src="https://streak-stats.demolab.com/?user=dhopavkarSujal&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak" />
+</p>
 
-<img src="https://streak-stats.demolab.com/?user=dhopavkarSujal&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
-
-<br />
-
-<img src="https://github-profile-trophy.vercel.app/?username=dhopavkarSujal&theme=onedark&no-frame=true&no-bg=true&margin-w=6&row=1" alt="GitHub Trophies" />
+<p>
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=dhopavkarSujal&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&area_color=1f6feb&hide_border=true" alt="Activity Graph" />
+</p>
 
 </div>
-
-<div align="center">
 
 <br />
 
