@@ -39,16 +39,16 @@
 
 </div>
 
-## About Me
+---
+
+## 👨‍💻 About Me
 
 I'm a **MERN Stack Developer** focused on building end-to-end web applications with **MongoDB**, **Express.js**, **React.js**, and **Node.js**—from responsive user interfaces to clean REST APIs and scalable databases.
 
-| | |
-| :--- | :--- |
-| 🚀 **Currently Building** | **MindCare**, **ServeShare** & **PlanSmart** |
-| 🌱 **Currently Learning** | **Java Fullstack Development** |
-| 🤝 **Open To** | Collaborations, freelance projects, and full-stack roles |
-| 💬 **Ask Me About** | `MongoDB` · `Express.js` · `React.js` · `Node.js` · `REST APIs` |
+- 🚀 **Currently building:** **MindCare**, **ServeShare** & **PlanSmart**
+- 🌱 **Currently learning:** **Java Fullstack Development**
+- 🤝 **Open to:** Collaborations, freelance projects, and full-stack roles
+- 💬 **Ask me about:** `MongoDB` · `Express.js` · `React.js` · `Node.js` · `REST APIs`
 
 ---
 
@@ -112,22 +112,28 @@ I'm a **MERN Stack Developer** focused on building end-to-end web applications w
 
 <div align="center">
 
+<!-- Row 1: Stats + Top Languages side by side -->
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dhopavkarSujal&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&include_all_commits=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhopavkarSujal&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=dhopavkarSujal&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&include_all_commits=true" alt="GitHub Stats" />
+  &nbsp;
+  <img width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhopavkarSujal&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" />
 </p>
 
+<!-- Row 2: Contribution Streak -->
 <p>
-  <img src="https://streak-stats.demolab.com/?user=dhopavkarSujal&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak" />
+  <img width="65%" src="https://streak-stats.demolab.com/?user=dhopavkarSujal&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak" />
 </p>
 
+<!-- Row 3: Activity Graph -->
 <p>
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=dhopavkarSujal&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&area_color=1f6feb&hide_border=true" alt="Activity Graph" />
 </p>
 
 </div>
 
-<br />
+---
+
+<div align="center">
 
 <!-- Profile Views -->
 <img src="https://komarev.com/ghpvc/?username=dhopavkarSujal&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="Profile Views" />
