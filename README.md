@@ -107,26 +107,20 @@ I'm a **MERN Stack Developer** focused on building end-to-end web applications w
 | **PlanSmart** | Productivity companion for organizing goals, tasks, reminders, notes, and schedules with an integrated calendar. | <a href="https://github.com/dhopavkarSujal?tab=repositories"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="PlanSmart Repo" /></a> | <a href="https://YOUR-PLANSMART-DEMO-URL"><img src="https://img.shields.io/badge/Live-1f6feb?style=flat-square&logo=vercel&logoColor=white" alt="PlanSmart Live" /></a> |
 
 ---
-
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<!-- Row 1: Stats + Top Languages side by side -->
+<!-- Row 1: Stats + Top Languages (using your shion.dev mirror) -->
 <p>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=dhopavkarSujal&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&include_all_commits=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.shion.dev/api?username=dhopavkarSujal&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&include_all_commits=true" alt="GitHub Stats" />
   &nbsp;
-  <img width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhopavkarSujal&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=dhopavkarSujal&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" />
 </p>
 
-<!-- Row 2: Contribution Streak -->
+<!-- Row 2: Contribution Streak (with bright white numbers) -->
 <p>
-  <img width="65%" src="https://streak-stats.demolab.com/?user=dhopavkarSujal&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak" />
-</p>
-
-<!-- Row 3: Activity Graph -->
-<p>
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=dhopavkarSujal&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&area_color=1f6feb&hide_border=true" alt="Activity Graph" />
+  <img width="65%" src="https://streak-stats.demolab.com/?user=dhopavkarSujal&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak" />
 </p>
 
 </div>
